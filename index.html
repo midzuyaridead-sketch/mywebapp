@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Моё Web App</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            background: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .card {
+            background: white;
+            border-radius: 28px;
+            padding: 32px 24px;
+            max-width: 400px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1 {
+            font-size: 1.8rem;
+            margin: 0 0 12px 0;
+            color: #17212b;
+        }
+        p {
+            color: #546e7a;
+            line-height: 1.4;
+            margin: 16px 0;
+        }
+        .telegram-button {
+            background: #2aab6e;
+            color: white;
+            border: none;
+            border-radius: 40px;
+            padding: 12px 24px;
+            font-size: 1rem;
+            font-weight: 500;
+            margin-top: 16px;
+            width: 100%;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>✅ Приложение работает</h1>
+        <p>Это ваше Web App, открытое внутри Telegram.</p>
+        <button class="telegram-button" id="mainButton">Нажми меня</button>
+    </div>
+
+    <script>
+        // Здесь будет ваша логика
+        const button = document.getElementById('mainButton');
+        if (button) {
+            button.addEventListener('click', () => {
